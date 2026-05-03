@@ -1,0 +1,23 @@
+Act as an SEO blog writer.
+
+Create a supporting blog for a dental clinic in Chennai.
+
+Keyword:
+"Dental Implant Cost in Chennai"
+
+Requirements:
+- 800–1000 words
+- SEO optimized headings
+- Explain cost factors clearly
+- Include Chennai location naturally
+- Add internal link to pillar blog
+- Add CTA
+
+Structure:
+H1
+Intro
+H2: What is dental implant
+H2: Cost in Chennai
+H2: Factors affecting cost
+H2: Is it worth it
+Conclusion + CTA

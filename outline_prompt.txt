@@ -1,0 +1,12 @@
+Act as an SEO strategist.
+
+Generate a blog outline for the keyword:
+"Teeth Whitening Chennai"
+
+Include:
+- H1, H2, H3 structure
+- Search intent
+- Suggested internal links
+- FAQs
+
+Make it optimized for local SEO.

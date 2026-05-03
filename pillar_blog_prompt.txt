@@ -1,0 +1,32 @@
+Act as an SEO content expert and medical content writer.
+
+Create a long-form SEO blog for a dental clinic.
+
+Business:
+Dental Clinic in Chennai
+
+Primary Keyword:
+"Best Dental Clinic in Chennai"
+
+Requirements:
+- Write 1200–1500 words
+- Use H1, H2, H3 headings
+- Include local SEO (Chennai naturally)
+- Add trust-building content (experience, hygiene, technology)
+- Include services offered
+- Add internal linking suggestions
+- Add CTA for booking appointment
+
+Structure:
+H1: Title with keyword
+Intro (problem + trust)
+H2: Why choose a dental clinic in Chennai
+H2: Services offered
+H3: Implants, Cleaning, Whitening, Braces
+H2: Cost of treatments
+H2: How to choose the right clinic
+H2: FAQs
+Conclusion with CTA
+
+Tone:
+Professional but simple, patient-friendly

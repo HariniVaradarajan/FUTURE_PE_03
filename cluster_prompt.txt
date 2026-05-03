@@ -1,0 +1,13 @@
+Act as an SEO expert.
+
+Create a content cluster for:
+"Dental Clinic in Chennai"
+
+Include:
+- 1 pillar blog topic
+- 5 supporting blog topics
+- Keywords for each
+- Search intent
+- Internal linking strategy
+
+Make it suitable for ranking on Google.
